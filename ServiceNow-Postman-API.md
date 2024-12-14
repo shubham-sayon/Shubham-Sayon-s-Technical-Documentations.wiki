@@ -1,4 +1,3 @@
-# ServiceNow Postman API
 The **ServiceNow Postman API** allows you to send POST requests to create an INCIDENT record in ServiceNow.
 
 `ServiceNow`, `Integration`, `Incident Creation`, `REST API`
