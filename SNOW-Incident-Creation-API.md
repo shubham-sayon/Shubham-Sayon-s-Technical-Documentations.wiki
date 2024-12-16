@@ -1,5 +1,3 @@
-Sends a request to reate an INCIDENT record in ServiceNow.
-
 `ServiceNow`, `Integration`, `Incident Creation`, `REST API`
 
 ***
