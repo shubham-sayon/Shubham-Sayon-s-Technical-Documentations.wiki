@@ -3,7 +3,7 @@
 ***
 ## Usage Info
 
-Sends a request to reate an INCIDENT record in ServiceNow.
+Sends a request to create an INCIDENT record in ServiceNow.
 
 ## Quick Overview
 To access the ServiceNow Incident Creation API from Postman follow these steps:
